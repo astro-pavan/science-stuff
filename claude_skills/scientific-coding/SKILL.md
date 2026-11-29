@@ -24,4 +24,6 @@ Check the changed code against both files:
 - Did you add anything the user didn't ask for, such as features, a CLI, dependencies, compatibility shims or extra options? Remove it, or ask about it.
 - Is any code unnecessary or duplicated?
 - Are inline comments brief and on one line?
+- Are function bodies split into paragraphs by single blank lines, one per step?
+- After formatting, did any end-of-line comment leave a statement wrapped as `)  # comment`? Move the comment above the statement.
 - Did you run the formatter on the files you changed, as `style.md` describes?

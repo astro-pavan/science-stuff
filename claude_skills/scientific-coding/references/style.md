@@ -39,6 +39,8 @@ Tests: use `Test`, in `test/runtests.jl`.
 
 - Name physical constants and parameters. Don't leave magic numbers in the code.
 - Put units in docstrings, or in variable names where that keeps things clear (`radius_km`).
+- Blank lines inside functions: split a function body into paragraphs, each a group of lines that does one thing (load the data, set up the grid, compute a term, print or return the results). Put a single blank line between paragraphs. Don't put one inside a group of closely related lines. Start a paragraph with a one-line comment when its purpose isn't obvious from the code. Use one blank line at most, and none straight after the signature or docstring. A function short enough to do only one thing needs no blank lines. (PEP 8: "use blank lines in functions, sparingly, to indicate logical sections"; Martin 2008, *Clean Code*, ch. 5.)
+- End-of-line comments: if one would push a line over the formatter's line length, put the comment on its own line above the statement instead. Don't let the formatter wrap the statement in brackets to make room for it (`)  # comment`). Check for this after running the formatter.
 
 ## Formatting
 
